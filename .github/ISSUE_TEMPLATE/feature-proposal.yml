@@ -1,0 +1,53 @@
+name: Feature Proposal
+description: Propose a capability for the SDS Slack Bot
+title: "[Feature]: "
+labels: ["enhancement", "needs-discussion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a feature! This template helps structure ideas for discussion.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: What problem does this solve or what opportunity does it address?
+      placeholder: "Currently, we have to manually... This causes..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: What would the bot do? Be as specific as possible.
+      placeholder: "The bot would... When a user... The result would be..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Example Use Case
+      description: Walk through a concrete scenario of this feature in action.
+      placeholder: |
+        1. User sends message "..."
+        2. Bot responds with...
+        3. User can then...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What other approaches did you think about?
+      placeholder: "We could also... but that would..."
+
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open Questions
+      description: What do we need to figure out?
+      placeholder: "Should this also handle...? What about edge case...?"
