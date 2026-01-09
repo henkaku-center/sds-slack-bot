@@ -1,6 +1,6 @@
 # SDS Slack Bot
 
-A collaborative project to design and build a Slack bot for SDS (Sapporo Digital Studio).
+A collaborative project to design and build a Slack bot for SDS (School of Design and Science).
 
 ## About This Project
 
